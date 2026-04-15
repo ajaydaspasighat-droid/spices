@@ -1,0 +1,23 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type VideoId__311199452 = Nat;
+type Video__1035008865 =
+  {
+    creatorAvatar : Text;
+    creatorName : Text;
+    description : Text;
+    duration : Nat;
+    id : VideoId__311199452;
+    likeCount : Nat;
+    title : Text;
+    videoUrl : Text
+  };
+actor {
+  stable videos :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Video__1035008865]];
+      var elementIndex : Nat__490723111
+    }
+};

@@ -1,0 +1,24 @@
+{
+  "overview": "A TikTok/Instagram Reels-style vertical video feed player. Swipe through fullscreen short videos with autoplay, play/pause, volume toggle, like button, and creator info overlays — built mobile-first for an immersive experience.",
+  "features": [
+    "Fullscreen vertical video feed",
+    "Swipe navigation between videos",
+    "Autoplay & tap to play/pause",
+    "Double-tap to like with animation",
+    "Volume toggle (muted/unmuted)",
+    "Creator avatar, name & description overlay",
+    "Sample video content preloaded",
+    "Mobile-first portrait layout"
+  ],
+  "category": "entertainment",
+  "tags": [
+    "video",
+    "reels",
+    "feed",
+    "short-form",
+    "tiktok",
+    "mobile",
+    "player"
+  ],
+  "last_updated": "2026-04-15T05:47:48.781Z"
+}

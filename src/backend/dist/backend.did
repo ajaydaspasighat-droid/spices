@@ -1,0 +1,23 @@
+type VideosPage = 
+ record {
+   nextOffset: opt nat;
+   total: nat;
+   videos: vec Video;
+ };
+type VideoId = nat;
+type Video = 
+ record {
+   creatorAvatar: text;
+   creatorName: text;
+   description: text;
+   duration: nat;
+   id: VideoId;
+   likeCount: nat;
+   title: text;
+   videoUrl: text;
+ };
+service : {
+  getVideo: (id: VideoId) -> (opt Video) query;
+  getVideos: (offset: nat, limit: nat) -> (VideosPage) query;
+  likeVideo: (id: VideoId) -> (bool);
+}
